@@ -26,7 +26,7 @@ Documentation debt is one of the most common bottlenecks in software development
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/auto-doc-generator.git](https://github.com/your-username/auto-doc-generator.git)
+   git clone [https://github.com/anushka2503769/auto-doc-generator](https://github.com/anushka2503769/auto-doc-generator)
    cd auto-doc-generator
 
 
