@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto-doc-generator"
+version = "1.0.0"
+description = "An AI-powered tool that scans source files and generates developer documentation."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "openai>=1.0.0",
+    "click>=8.0.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.0.0"
+]
+
+[project.scripts]
+autodoc = "autodoc.cli:main"
